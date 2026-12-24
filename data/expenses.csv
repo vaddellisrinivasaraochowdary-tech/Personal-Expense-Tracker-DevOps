@@ -1,0 +1,542 @@
+date,category,amount,payment_method,note
+2024-07-01,Rent,8000.0,Net Banking,Monthly rent
+2024-07-01,Food & Dining,579.81,Credit Card,Restaurant dinner
+2024-07-01,Utilities,1685.06,UPI,Water bill
+2024-07-01,Transportation,201.92,UPI,Bus ticket
+2024-07-02,Food & Dining,449.59,Cash,Lunch with friends
+2024-07-02,Personal Care,730.99,Debit Card,Haircut
+2024-07-02,Groceries,787.99,Debit Card,Fruits
+2024-07-03,Education,1950.9,UPI,Stationery
+2024-07-03,Transportation,360.89,Credit Card,Metro card recharge
+2024-07-03,Groceries,702.77,Debit Card,Local market
+2024-07-03,Utilities,1226.67,Cash,Internet bill
+2024-07-03,Groceries,835.44,UPI,Dairy products
+2024-07-04,Utilities,1030.31,Debit Card,Mobile recharge
+2024-07-04,Education,4120.71,Net Banking,Online course
+2024-07-05,Transportation,316.34,Debit Card,Uber ride
+2024-07-05,Personal Care,432.69,Credit Card,Salon visit
+2024-07-05,Transportation,343.19,Debit Card,Bus ticket
+2024-07-05,Utilities,1365.82,Net Banking,Water bill
+2024-07-05,Entertainment,680.04,Debit Card,OTT subscription
+2024-07-06,Groceries,871.56,Net Banking,Local market
+2024-07-06,Food & Dining,558.1,Net Banking,Restaurant dinner
+2024-07-06,Groceries,412.95,Cash,Vegetables
+2024-07-06,Personal Care,666.25,Cash,Perfume
+2024-07-06,Food & Dining,489.48,Debit Card,Street food
+2024-07-07,Entertainment,310.66,Debit Card,Gaming
+2024-07-07,Education,1933.94,UPI,Books
+2024-07-08,Utilities,2147.42,Credit Card,Water bill
+2024-07-08,Entertainment,668.21,UPI,Netflix subscription
+2024-07-08,Entertainment,138.79,Debit Card,Gaming
+2024-07-08,Groceries,759.83,Cash,Fruits
+2024-07-09,Entertainment,323.1,Credit Card,Movie tickets
+2024-07-10,Utilities,1817.34,Credit Card,Electricity bill
+2024-07-10,Groceries,982.23,UPI,BigBasket order
+2024-07-10,Healthcare,1282.88,UPI,Gym membership
+2024-07-11,Transportation,228.6,Credit Card,Auto fare
+2024-07-11,Transportation,306.94,Net Banking,Uber ride
+2024-07-11,Personal Care,564.95,Net Banking,Perfume
+2024-07-12,Groceries,1084.56,Credit Card,Dairy products
+2024-07-12,Transportation,397.94,Debit Card,Metro card recharge
+2024-07-12,Education,4126.29,Credit Card,Stationery
+2024-07-13,Shopping,588.4,Credit Card,Electronics
+2024-07-13,Groceries,608.38,Net Banking,BigBasket order
+2024-07-14,Personal Care,362.29,UPI,Salon visit
+2024-07-14,Personal Care,396.65,Credit Card,Salon visit
+2024-07-14,Shopping,1280.09,Debit Card,Electronics
+2024-07-14,Food & Dining,569.51,Net Banking,Zomato order
+2024-07-15,Entertainment,454.18,Cash,Concert
+2024-07-16,Transportation,290.71,Credit Card,Petrol
+2024-07-16,Education,535.4,Cash,Coaching fees
+2024-07-16,Utilities,680.5,Credit Card,Water bill
+2024-07-17,Shopping,2772.91,Debit Card,Books
+2024-07-17,Food & Dining,328.12,UPI,Street food
+2024-07-18,Education,4669.24,Debit Card,Stationery
+2024-07-18,Transportation,420.98,Debit Card,Bus ticket
+2024-07-18,Transportation,208.34,Net Banking,Bus ticket
+2024-07-18,Healthcare,1015.87,UPI,Doctor visit
+2024-07-19,Groceries,991.02,Credit Card,BigBasket order
+2024-07-19,Education,1400.34,Debit Card,Coaching fees
+2024-07-20,Transportation,99.87,Credit Card,Bus ticket
+2024-07-20,Shopping,2586.79,Cash,Electronics
+2024-07-20,Groceries,678.37,Credit Card,Vegetables
+2024-07-20,Shopping,2156.16,Debit Card,Electronics
+2024-07-20,Entertainment,218.16,Debit Card,Netflix subscription
+2024-07-21,Education,4751.41,Net Banking,Books
+2024-07-21,Food & Dining,766.27,Net Banking,Lunch with friends
+2024-07-21,Entertainment,1369.58,Cash,Netflix subscription
+2024-07-21,Utilities,1902.52,Credit Card,Electricity bill
+2024-07-22,Education,3201.77,Credit Card,Online course
+2024-07-22,Healthcare,506.22,Net Banking,Doctor visit
+2024-07-22,Food & Dining,617.08,Cash,Street food
+2024-07-22,Groceries,318.51,Credit Card,Local market
+2024-07-23,Utilities,1992.89,Cash,Internet bill
+2024-07-23,Education,4353.52,Net Banking,Books
+2024-07-23,Utilities,1953.42,Credit Card,Gas bill
+2024-07-24,Education,4066.09,UPI,Coaching fees
+2024-07-24,Utilities,970.97,Cash,Internet bill
+2024-07-25,Groceries,285.74,Cash,Local market
+2024-07-25,Healthcare,1953.92,Cash,Medicines
+2024-07-25,Education,3688.04,Net Banking,Coaching fees
+2024-07-26,Transportation,300.65,UPI,Metro card recharge
+2024-07-27,Groceries,1108.23,Net Banking,Dairy products
+2024-07-27,Food & Dining,153.48,Net Banking,Lunch with friends
+2024-07-28,Utilities,2455.05,Debit Card,Internet bill
+2024-07-28,Personal Care,128.79,Credit Card,Salon visit
+2024-07-28,Shopping,1660.12,Debit Card,Books
+2024-07-28,Shopping,542.05,Net Banking,Books
+2024-07-29,Utilities,733.68,UPI,Internet bill
+2024-07-29,Groceries,1071.68,Debit Card,Vegetables
+2024-07-30,Utilities,2305.59,Debit Card,Mobile recharge
+2024-07-30,Utilities,1533.95,Cash,Internet bill
+2024-07-30,Healthcare,1526.36,Cash,Medicines
+2024-07-30,Personal Care,697.12,Cash,Haircut
+2024-07-31,Shopping,447.33,Credit Card,Amazon purchase
+2024-07-31,Groceries,460.22,Cash,Fruits
+2024-08-01,Rent,8000.0,Net Banking,Monthly rent
+2024-08-01,Groceries,240.79,Debit Card,Dairy products
+2024-08-02,Groceries,692.99,Credit Card,BigBasket order
+2024-08-02,Healthcare,368.44,Debit Card,Medicines
+2024-08-02,Shopping,2324.83,Debit Card,Home decor
+2024-08-02,Entertainment,916.97,UPI,OTT subscription
+2024-08-03,Shopping,1424.33,UPI,Clothes
+2024-08-03,Groceries,876.91,Debit Card,BigBasket order
+2024-08-03,Utilities,1862.62,UPI,Gas bill
+2024-08-03,Healthcare,1262.61,UPI,Lab tests
+2024-08-03,Shopping,377.96,Cash,Books
+2024-08-04,Utilities,1688.41,UPI,Water bill
+2024-08-04,Food & Dining,576.51,Cash,Cafe coffee
+2024-08-04,Shopping,870.69,UPI,Electronics
+2024-08-04,Healthcare,1636.66,UPI,Vitamins
+2024-08-05,Education,916.48,Debit Card,Books
+2024-08-05,Entertainment,1451.07,Cash,Movie tickets
+2024-08-05,Food & Dining,704.02,Credit Card,Street food
+2024-08-05,Education,1782.21,Credit Card,Online course
+2024-08-05,Utilities,1481.69,Cash,Water bill
+2024-08-06,Shopping,1269.42,UPI,Electronics
+2024-08-06,Personal Care,239.91,Cash,Grooming kit
+2024-08-06,Groceries,468.48,Net Banking,Fruits
+2024-08-06,Transportation,390.42,Debit Card,Bus ticket
+2024-08-06,Shopping,1472.09,Cash,Amazon purchase
+2024-08-07,Personal Care,339.22,Cash,Skincare products
+2024-08-08,Groceries,727.28,Net Banking,BigBasket order
+2024-08-08,Utilities,1436.44,UPI,Gas bill
+2024-08-09,Shopping,2957.3,Debit Card,Clothes
+2024-08-09,Personal Care,399.41,Net Banking,Haircut
+2024-08-09,Personal Care,153.57,UPI,Perfume
+2024-08-10,Personal Care,397.44,UPI,Grooming kit
+2024-08-11,Utilities,1210.92,Net Banking,Electricity bill
+2024-08-11,Personal Care,111.39,Cash,Skincare products
+2024-08-11,Shopping,2575.86,UPI,Amazon purchase
+2024-08-11,Education,4445.4,Debit Card,Coaching fees
+2024-08-11,Groceries,957.35,Cash,Dairy products
+2024-08-12,Healthcare,1940.1,Credit Card,Medicines
+2024-08-12,Shopping,511.2,Net Banking,Electronics
+2024-08-12,Transportation,245.21,UPI,Uber ride
+2024-08-13,Transportation,55.99,Cash,Petrol
+2024-08-13,Education,4409.51,Net Banking,Stationery
+2024-08-13,Utilities,1737.0,Net Banking,Water bill
+2024-08-13,Education,4120.88,UPI,Books
+2024-08-14,Food & Dining,274.02,UPI,Restaurant dinner
+2024-08-14,Food & Dining,286.0,Credit Card,Restaurant dinner
+2024-08-15,Personal Care,233.64,Debit Card,Grooming kit
+2024-08-15,Shopping,1579.77,UPI,Amazon purchase
+2024-08-15,Shopping,2736.52,Cash,Books
+2024-08-15,Groceries,219.63,Cash,Dairy products
+2024-08-16,Entertainment,512.76,Cash,Movie tickets
+2024-08-16,Healthcare,214.17,Cash,Gym membership
+2024-08-17,Personal Care,799.32,UPI,Grooming kit
+2024-08-17,Education,2687.45,Net Banking,Software subscription
+2024-08-17,Groceries,431.91,UPI,Dairy products
+2024-08-17,Food & Dining,424.3,Debit Card,Lunch with friends
+2024-08-18,Utilities,2285.75,Cash,Gas bill
+2024-08-19,Groceries,822.7,Debit Card,Fruits
+2024-08-20,Food & Dining,254.87,Credit Card,Street food
+2024-08-20,Healthcare,988.6,Net Banking,Medicines
+2024-08-20,Healthcare,1859.12,Cash,Medicines
+2024-08-20,Utilities,1945.99,Cash,Gas bill
+2024-08-21,Groceries,999.76,Credit Card,Dairy products
+2024-08-21,Entertainment,495.44,UPI,Gaming
+2024-08-21,Shopping,767.89,Credit Card,Home decor
+2024-08-22,Transportation,407.07,Cash,Metro card recharge
+2024-08-22,Entertainment,393.21,UPI,Movie tickets
+2024-08-22,Healthcare,1785.63,Debit Card,Medicines
+2024-08-22,Shopping,2535.46,Net Banking,Amazon purchase
+2024-08-23,Healthcare,975.12,Net Banking,Medicines
+2024-08-24,Personal Care,256.87,Debit Card,Salon visit
+2024-08-25,Food & Dining,650.56,Net Banking,Cafe coffee
+2024-08-25,Shopping,2604.2,Net Banking,Home decor
+2024-08-25,Transportation,367.88,Cash,Petrol
+2024-08-26,Transportation,401.74,Net Banking,Uber ride
+2024-08-27,Food & Dining,479.75,Credit Card,Zomato order
+2024-08-27,Entertainment,1375.38,Credit Card,Concert
+2024-08-27,Groceries,961.96,Cash,BigBasket order
+2024-08-27,Shopping,2047.15,Debit Card,Clothes
+2024-08-27,Transportation,431.87,Cash,Petrol
+2024-08-28,Entertainment,1268.74,Cash,Concert
+2024-08-29,Personal Care,219.88,Debit Card,Salon visit
+2024-08-29,Education,2122.9,Credit Card,Books
+2024-08-29,Personal Care,395.21,Credit Card,Skincare products
+2024-08-30,Education,4631.09,Cash,Software subscription
+2024-08-30,Healthcare,1898.73,Cash,Medicines
+2024-08-30,Food & Dining,616.46,Net Banking,Zomato order
+2024-08-30,Transportation,202.24,Cash,Auto fare
+2024-08-31,Food & Dining,405.62,UPI,Restaurant dinner
+2024-08-31,Food & Dining,785.53,Net Banking,Cafe coffee
+2024-08-31,Education,2309.01,Net Banking,Coaching fees
+2024-08-31,Healthcare,1836.62,UPI,Lab tests
+2024-09-01,Rent,8000.0,Net Banking,Monthly rent
+2024-09-01,Shopping,2190.8,Cash,Clothes
+2024-09-01,Personal Care,537.05,Net Banking,Grooming kit
+2024-09-01,Healthcare,1797.81,Cash,Medicines
+2024-09-01,Utilities,668.56,Net Banking,Water bill
+2024-09-01,Education,3762.94,Credit Card,Software subscription
+2024-09-02,Utilities,927.47,Net Banking,Mobile recharge
+2024-09-02,Utilities,1542.67,Credit Card,Electricity bill
+2024-09-02,Food & Dining,728.71,Net Banking,Lunch with friends
+2024-09-02,Utilities,982.68,Debit Card,Gas bill
+2024-09-02,Personal Care,177.31,UPI,Salon visit
+2024-09-03,Personal Care,348.13,UPI,Haircut
+2024-09-03,Groceries,497.96,UPI,Fruits
+2024-09-03,Healthcare,1969.31,Net Banking,Vitamins
+2024-09-04,Entertainment,590.47,Debit Card,OTT subscription
+2024-09-04,Shopping,2228.75,Net Banking,Clothes
+2024-09-04,Transportation,197.53,Net Banking,Auto fare
+2024-09-04,Healthcare,1017.76,Credit Card,Gym membership
+2024-09-04,Education,868.76,UPI,Stationery
+2024-09-05,Groceries,414.78,UPI,Vegetables
+2024-09-05,Personal Care,381.93,Net Banking,Perfume
+2024-09-06,Utilities,1668.61,Cash,Gas bill
+2024-09-06,Groceries,931.72,Cash,Local market
+2024-09-06,Shopping,1665.62,Cash,Books
+2024-09-06,Shopping,2913.69,Net Banking,Home decor
+2024-09-07,Entertainment,737.61,UPI,Netflix subscription
+2024-09-08,Healthcare,1859.06,UPI,Vitamins
+2024-09-08,Education,996.51,Debit Card,Software subscription
+2024-09-08,Utilities,580.56,Credit Card,Electricity bill
+2024-09-08,Healthcare,748.86,Debit Card,Lab tests
+2024-09-08,Utilities,1471.85,Credit Card,Internet bill
+2024-09-09,Education,718.93,Debit Card,Coaching fees
+2024-09-09,Entertainment,356.31,Cash,Movie tickets
+2024-09-09,Transportation,296.39,UPI,Uber ride
+2024-09-09,Education,2665.29,Debit Card,Software subscription
+2024-09-09,Groceries,1100.29,Cash,Fruits
+2024-09-10,Shopping,2357.27,Net Banking,Books
+2024-09-10,Groceries,867.22,Credit Card,Vegetables
+2024-09-10,Transportation,409.92,Net Banking,Petrol
+2024-09-10,Education,1547.7,Cash,Coaching fees
+2024-09-10,Personal Care,132.07,Cash,Salon visit
+2024-09-11,Shopping,2209.46,Net Banking,Electronics
+2024-09-12,Transportation,339.76,UPI,Auto fare
+2024-09-12,Personal Care,503.8,UPI,Perfume
+2024-09-12,Personal Care,232.58,Cash,Perfume
+2024-09-12,Food & Dining,228.18,Net Banking,Restaurant dinner
+2024-09-12,Food & Dining,328.73,Credit Card,Restaurant dinner
+2024-09-13,Groceries,284.65,Net Banking,Dairy products
+2024-09-13,Healthcare,923.24,UPI,Gym membership
+2024-09-13,Food & Dining,370.97,Credit Card,Street food
+2024-09-13,Food & Dining,708.77,Debit Card,Street food
+2024-09-13,Utilities,682.05,UPI,Mobile recharge
+2024-09-14,Utilities,788.07,Debit Card,Electricity bill
+2024-09-14,Shopping,1128.34,Cash,Clothes
+2024-09-15,Healthcare,526.62,UPI,Lab tests
+2024-09-16,Transportation,194.02,Cash,Metro card recharge
+2024-09-16,Utilities,1251.03,UPI,Electricity bill
+2024-09-16,Entertainment,435.47,Net Banking,OTT subscription
+2024-09-16,Entertainment,790.17,Net Banking,Gaming
+2024-09-17,Utilities,621.26,Cash,Mobile recharge
+2024-09-18,Transportation,267.88,Cash,Auto fare
+2024-09-18,Food & Dining,324.95,Net Banking,Zomato order
+2024-09-18,Entertainment,1168.17,Credit Card,Concert
+2024-09-18,Education,2506.92,Net Banking,Books
+2024-09-19,Healthcare,1172.79,Credit Card,Medicines
+2024-09-19,Personal Care,766.83,Net Banking,Grooming kit
+2024-09-20,Food & Dining,678.22,Net Banking,Cafe coffee
+2024-09-21,Food & Dining,189.11,Cash,Cafe coffee
+2024-09-21,Utilities,2178.98,Cash,Water bill
+2024-09-22,Personal Care,296.92,Credit Card,Perfume
+2024-09-22,Transportation,185.29,Cash,Uber ride
+2024-09-23,Personal Care,799.17,Cash,Skincare products
+2024-09-23,Personal Care,770.19,Debit Card,Salon visit
+2024-09-24,Groceries,473.01,Debit Card,Vegetables
+2024-09-24,Entertainment,743.72,Net Banking,Concert
+2024-09-24,Food & Dining,744.11,Credit Card,Zomato order
+2024-09-25,Groceries,204.28,UPI,Local market
+2024-09-25,Education,3001.06,Cash,Stationery
+2024-09-25,Personal Care,156.8,UPI,Perfume
+2024-09-25,Food & Dining,730.17,Cash,Zomato order
+2024-09-25,Healthcare,1949.67,Cash,Vitamins
+2024-09-26,Education,1297.34,UPI,Online course
+2024-09-26,Groceries,570.48,Credit Card,Fruits
+2024-09-26,Food & Dining,293.99,UPI,Cafe coffee
+2024-09-27,Entertainment,225.95,Net Banking,Concert
+2024-09-27,Entertainment,427.96,Cash,Concert
+2024-09-27,Food & Dining,332.49,Net Banking,Restaurant dinner
+2024-09-28,Entertainment,1477.97,Cash,Movie tickets
+2024-09-29,Personal Care,445.81,Net Banking,Skincare products
+2024-09-29,Shopping,476.47,Credit Card,Amazon purchase
+2024-09-29,Shopping,1000.99,Net Banking,Clothes
+2024-09-30,Utilities,883.7,UPI,Mobile recharge
+2024-09-30,Utilities,1861.36,Cash,Electricity bill
+2024-09-30,Education,3384.35,UPI,Coaching fees
+2024-09-30,Education,4299.54,Cash,Coaching fees
+2024-09-30,Transportation,356.08,Cash,Petrol
+2024-10-01,Rent,8000.0,Net Banking,Monthly rent
+2024-10-01,Personal Care,631.32,Credit Card,Haircut
+2024-10-01,Utilities,2336.78,Net Banking,Gas bill
+2024-10-01,Healthcare,209.29,Credit Card,Lab tests
+2024-10-02,Food & Dining,793.67,Credit Card,Street food
+2024-10-03,Entertainment,375.63,Debit Card,Concert
+2024-10-04,Transportation,62.54,Cash,Uber ride
+2024-10-05,Healthcare,1712.91,Credit Card,Doctor visit
+2024-10-05,Groceries,438.36,Debit Card,BigBasket order
+2024-10-05,Healthcare,1135.42,Credit Card,Doctor visit
+2024-10-05,Groceries,964.1,Cash,Dairy products
+2024-10-05,Transportation,88.49,UPI,Uber ride
+2024-10-06,Healthcare,1802.15,UPI,Medicines
+2024-10-06,Food & Dining,747.43,Cash,Zomato order
+2024-10-06,Utilities,1721.48,Cash,Electricity bill
+2024-10-06,Transportation,354.9,Net Banking,Uber ride
+2024-10-07,Education,2307.57,Net Banking,Stationery
+2024-10-07,Entertainment,1310.42,Net Banking,Movie tickets
+2024-10-07,Groceries,583.92,Cash,Dairy products
+2024-10-08,Transportation,202.83,UPI,Petrol
+2024-10-08,Personal Care,329.74,Credit Card,Haircut
+2024-10-08,Transportation,55.53,UPI,Bus ticket
+2024-10-08,Entertainment,1366.12,Credit Card,OTT subscription
+2024-10-08,Utilities,1210.78,Cash,Mobile recharge
+2024-10-09,Shopping,956.51,UPI,Amazon purchase
+2024-10-09,Shopping,1141.5,Cash,Home decor
+2024-10-09,Healthcare,760.14,Net Banking,Medicines
+2024-10-09,Shopping,1567.71,Net Banking,Electronics
+2024-10-10,Healthcare,1946.49,Net Banking,Vitamins
+2024-10-10,Shopping,454.76,Net Banking,Home decor
+2024-10-10,Food & Dining,424.34,Credit Card,Restaurant dinner
+2024-10-11,Transportation,203.7,Cash,Petrol
+2024-10-11,Healthcare,1733.62,Net Banking,Lab tests
+2024-10-12,Utilities,1337.39,Credit Card,Electricity bill
+2024-10-12,Groceries,1076.11,UPI,Fruits
+2024-10-12,Entertainment,1387.94,Credit Card,Netflix subscription
+2024-10-12,Groceries,823.92,Credit Card,Fruits
+2024-10-12,Healthcare,1653.09,Cash,Medicines
+2024-10-13,Shopping,2530.43,UPI,Electronics
+2024-10-13,Food & Dining,197.93,UPI,Lunch with friends
+2024-10-13,Transportation,114.08,Cash,Auto fare
+2024-10-13,Healthcare,279.03,UPI,Medicines
+2024-10-14,Utilities,848.29,Debit Card,Internet bill
+2024-10-14,Healthcare,1725.56,Credit Card,Medicines
+2024-10-15,Food & Dining,264.45,Debit Card,Zomato order
+2024-10-15,Food & Dining,690.44,Credit Card,Street food
+2024-10-16,Healthcare,1885.01,Debit Card,Gym membership
+2024-10-17,Healthcare,1657.08,Credit Card,Vitamins
+2024-10-17,Education,4452.75,UPI,Online course
+2024-10-18,Shopping,2446.22,Credit Card,Home decor
+2024-10-18,Education,3624.59,Debit Card,Software subscription
+2024-10-19,Entertainment,1389.42,Net Banking,OTT subscription
+2024-10-19,Entertainment,1296.21,Debit Card,Netflix subscription
+2024-10-19,Healthcare,644.91,Debit Card,Medicines
+2024-10-19,Personal Care,777.87,Cash,Skincare products
+2024-10-20,Groceries,991.0,Net Banking,BigBasket order
+2024-10-21,Personal Care,371.68,Net Banking,Salon visit
+2024-10-21,Groceries,718.89,Credit Card,Vegetables
+2024-10-22,Personal Care,586.16,Cash,Grooming kit
+2024-10-22,Utilities,1662.37,Net Banking,Electricity bill
+2024-10-22,Entertainment,407.34,Credit Card,Gaming
+2024-10-23,Education,1483.67,Cash,Stationery
+2024-10-23,Shopping,2825.85,Debit Card,Electronics
+2024-10-24,Transportation,110.45,UPI,Metro card recharge
+2024-10-24,Groceries,718.82,Credit Card,Dairy products
+2024-10-24,Food & Dining,452.41,Net Banking,Cafe coffee
+2024-10-24,Education,2530.18,Cash,Stationery
+2024-10-24,Healthcare,1648.11,Debit Card,Lab tests
+2024-10-25,Food & Dining,266.72,Credit Card,Cafe coffee
+2024-10-25,Transportation,211.59,UPI,Metro card recharge
+2024-10-25,Personal Care,458.95,UPI,Salon visit
+2024-10-25,Entertainment,237.77,UPI,Concert
+2024-10-26,Personal Care,240.21,Credit Card,Salon visit
+2024-10-27,Utilities,1990.42,Debit Card,Internet bill
+2024-10-27,Shopping,2995.69,Net Banking,Electronics
+2024-10-27,Food & Dining,650.55,Debit Card,Cafe coffee
+2024-10-28,Education,4198.38,UPI,Stationery
+2024-10-28,Personal Care,792.49,Credit Card,Grooming kit
+2024-10-28,Entertainment,417.7,Credit Card,Gaming
+2024-10-28,Entertainment,822.16,Net Banking,Gaming
+2024-10-29,Healthcare,1625.45,Debit Card,Medicines
+2024-10-29,Education,3965.59,Cash,Books
+2024-10-29,Groceries,649.97,Net Banking,BigBasket order
+2024-10-29,Healthcare,450.11,Credit Card,Lab tests
+2024-10-30,Groceries,1010.4,Debit Card,Vegetables
+2024-10-31,Education,2415.74,Cash,Software subscription
+2024-10-31,Utilities,1152.16,UPI,Mobile recharge
+2024-11-01,Rent,8000.0,Net Banking,Monthly rent
+2024-11-01,Shopping,714.97,Debit Card,Home decor
+2024-11-02,Education,4910.77,Credit Card,Stationery
+2024-11-02,Transportation,290.52,Credit Card,Petrol
+2024-11-02,Transportation,197.98,Cash,Metro card recharge
+2024-11-02,Transportation,127.14,Net Banking,Auto fare
+2024-11-02,Food & Dining,687.21,Net Banking,Street food
+2024-11-03,Shopping,837.3,Cash,Electronics
+2024-11-04,Entertainment,507.55,Net Banking,Movie tickets
+2024-11-04,Groceries,257.45,Net Banking,BigBasket order
+2024-11-05,Healthcare,1747.47,Cash,Gym membership
+2024-11-05,Shopping,2971.91,Credit Card,Home decor
+2024-11-06,Groceries,943.14,Cash,Local market
+2024-11-06,Shopping,2650.21,Debit Card,Books
+2024-11-06,Groceries,358.78,Net Banking,Vegetables
+2024-11-06,Entertainment,803.47,Cash,Concert
+2024-11-07,Food & Dining,794.21,Cash,Zomato order
+2024-11-07,Education,3221.82,Credit Card,Software subscription
+2024-11-08,Groceries,660.2,Net Banking,BigBasket order
+2024-11-08,Transportation,179.56,Cash,Metro card recharge
+2024-11-08,Utilities,1282.18,Credit Card,Gas bill
+2024-11-09,Shopping,2729.9,Cash,Books
+2024-11-09,Education,4598.75,Credit Card,Software subscription
+2024-11-10,Education,3643.9,UPI,Books
+2024-11-11,Utilities,2265.11,Net Banking,Water bill
+2024-11-11,Transportation,364.12,Credit Card,Petrol
+2024-11-12,Personal Care,184.86,Debit Card,Haircut
+2024-11-12,Transportation,276.98,Debit Card,Petrol
+2024-11-12,Groceries,364.84,Credit Card,Dairy products
+2024-11-12,Food & Dining,450.41,UPI,Street food
+2024-11-13,Healthcare,1542.72,Credit Card,Gym membership
+2024-11-13,Food & Dining,156.98,UPI,Restaurant dinner
+2024-11-13,Healthcare,1406.53,Cash,Gym membership
+2024-11-13,Groceries,268.24,Net Banking,Local market
+2024-11-14,Shopping,1571.13,Debit Card,Clothes
+2024-11-14,Shopping,2563.94,Net Banking,Amazon purchase
+2024-11-14,Shopping,1094.19,Net Banking,Books
+2024-11-14,Shopping,509.48,UPI,Electronics
+2024-11-15,Groceries,558.09,Credit Card,BigBasket order
+2024-11-15,Personal Care,251.32,UPI,Perfume
+2024-11-16,Education,3606.56,Cash,Online course
+2024-11-17,Food & Dining,181.63,Cash,Restaurant dinner
+2024-11-17,Entertainment,624.5,Credit Card,Netflix subscription
+2024-11-17,Transportation,57.22,UPI,Uber ride
+2024-11-17,Healthcare,1676.95,UPI,Medicines
+2024-11-17,Transportation,408.62,Credit Card,Auto fare
+2024-11-18,Education,2806.25,Debit Card,Coaching fees
+2024-11-19,Entertainment,974.54,Net Banking,Gaming
+2024-11-19,Education,1043.62,Credit Card,Online course
+2024-11-19,Healthcare,782.06,UPI,Gym membership
+2024-11-19,Healthcare,221.57,Credit Card,Gym membership
+2024-11-19,Entertainment,192.42,Debit Card,OTT subscription
+2024-11-20,Food & Dining,193.77,Credit Card,Street food
+2024-11-20,Utilities,2035.09,Cash,Electricity bill
+2024-11-20,Personal Care,653.88,Net Banking,Skincare products
+2024-11-21,Transportation,319.94,Cash,Auto fare
+2024-11-21,Healthcare,515.6,Debit Card,Gym membership
+2024-11-21,Transportation,200.8,Net Banking,Bus ticket
+2024-11-22,Education,2799.62,Credit Card,Software subscription
+2024-11-22,Food & Dining,301.19,Net Banking,Zomato order
+2024-11-22,Utilities,972.79,Cash,Internet bill
+2024-11-22,Transportation,76.97,Debit Card,Petrol
+2024-11-23,Entertainment,312.34,Credit Card,Movie tickets
+2024-11-23,Entertainment,1392.77,Net Banking,Gaming
+2024-11-23,Healthcare,441.68,Debit Card,Doctor visit
+2024-11-24,Education,3416.21,Debit Card,Online course
+2024-11-24,Entertainment,1285.71,Debit Card,Concert
+2024-11-24,Entertainment,388.14,UPI,Netflix subscription
+2024-11-24,Entertainment,951.29,Cash,OTT subscription
+2024-11-24,Healthcare,530.38,UPI,Doctor visit
+2024-11-25,Transportation,479.15,UPI,Auto fare
+2024-11-25,Entertainment,275.79,Credit Card,OTT subscription
+2024-11-25,Personal Care,681.85,Credit Card,Skincare products
+2024-11-25,Personal Care,154.72,Cash,Salon visit
+2024-11-26,Entertainment,442.89,Credit Card,OTT subscription
+2024-11-26,Entertainment,524.34,Net Banking,Gaming
+2024-11-27,Utilities,2224.85,Cash,Electricity bill
+2024-11-27,Healthcare,916.84,Credit Card,Gym membership
+2024-11-28,Education,2773.82,Cash,Books
+2024-11-28,Groceries,219.81,Cash,Fruits
+2024-11-28,Transportation,391.49,Debit Card,Bus ticket
+2024-11-28,Personal Care,206.96,Credit Card,Salon visit
+2024-11-29,Groceries,505.85,Debit Card,Fruits
+2024-11-29,Personal Care,524.22,UPI,Salon visit
+2024-11-29,Shopping,2230.13,Credit Card,Clothes
+2024-11-29,Entertainment,105.85,Net Banking,Concert
+2024-11-30,Education,4665.61,Cash,Coaching fees
+2024-11-30,Education,2702.98,Net Banking,Online course
+2024-11-30,Education,4482.5,UPI,Stationery
+2024-11-30,Shopping,824.42,Cash,Electronics
+2024-12-01,Rent,8000.0,Net Banking,Monthly rent
+2024-12-01,Personal Care,596.39,Debit Card,Haircut
+2024-12-01,Education,4669.33,Credit Card,Books
+2024-12-01,Groceries,234.51,Debit Card,BigBasket order
+2024-12-02,Utilities,1710.87,Credit Card,Water bill
+2024-12-02,Entertainment,943.01,Credit Card,Movie tickets
+2024-12-03,Transportation,339.98,Cash,Petrol
+2024-12-04,Transportation,283.34,Credit Card,Petrol
+2024-12-04,Shopping,2540.32,Debit Card,Electronics
+2024-12-04,Personal Care,777.38,Cash,Perfume
+2024-12-04,Utilities,1967.87,UPI,Electricity bill
+2024-12-04,Healthcare,1665.61,Debit Card,Medicines
+2024-12-05,Utilities,512.84,Credit Card,Gas bill
+2024-12-05,Food & Dining,212.97,Cash,Lunch with friends
+2024-12-05,Education,3445.35,Cash,Books
+2024-12-05,Shopping,1311.56,Credit Card,Clothes
+2024-12-06,Shopping,1657.06,UPI,Books
+2024-12-06,Entertainment,359.89,UPI,Netflix subscription
+2024-12-06,Entertainment,463.09,Cash,Gaming
+2024-12-06,Transportation,440.76,Credit Card,Uber ride
+2024-12-07,Transportation,219.98,Debit Card,Uber ride
+2024-12-07,Healthcare,253.4,Credit Card,Gym membership
+2024-12-07,Groceries,872.8,UPI,BigBasket order
+2024-12-08,Utilities,2003.6,UPI,Mobile recharge
+2024-12-09,Transportation,144.98,UPI,Petrol
+2024-12-10,Personal Care,790.83,Debit Card,Grooming kit
+2024-12-10,Groceries,956.91,Net Banking,Fruits
+2024-12-10,Healthcare,867.41,Debit Card,Lab tests
+2024-12-10,Entertainment,1417.39,Cash,Gaming
+2024-12-10,Food & Dining,783.95,Debit Card,Zomato order
+2024-12-11,Groceries,1070.54,Cash,Local market
+2024-12-12,Transportation,441.05,Debit Card,Auto fare
+2024-12-13,Groceries,818.35,Cash,Dairy products
+2024-12-13,Education,3471.03,UPI,Coaching fees
+2024-12-13,Food & Dining,561.96,UPI,Cafe coffee
+2024-12-14,Entertainment,949.47,Cash,OTT subscription
+2024-12-14,Transportation,206.75,Cash,Uber ride
+2024-12-14,Education,1822.38,Credit Card,Books
+2024-12-14,Personal Care,713.36,Net Banking,Haircut
+2024-12-15,Groceries,996.82,Debit Card,Dairy products
+2024-12-15,Groceries,368.05,Cash,BigBasket order
+2024-12-16,Personal Care,268.63,Credit Card,Skincare products
+2024-12-16,Transportation,97.46,UPI,Auto fare
+2024-12-16,Healthcare,1824.77,Debit Card,Medicines
+2024-12-16,Utilities,1831.87,UPI,Internet bill
+2024-12-17,Groceries,290.44,Debit Card,Local market
+2024-12-17,Transportation,339.79,Cash,Petrol
+2024-12-17,Personal Care,776.37,Cash,Skincare products
+2024-12-17,Entertainment,462.73,Debit Card,Movie tickets
+2024-12-17,Transportation,90.11,Net Banking,Auto fare
+2024-12-18,Healthcare,429.35,Debit Card,Gym membership
+2024-12-19,Food & Dining,352.02,Net Banking,Lunch with friends
+2024-12-19,Entertainment,1285.97,Cash,Concert
+2024-12-19,Healthcare,1635.53,Credit Card,Vitamins
+2024-12-19,Entertainment,249.22,UPI,OTT subscription
+2024-12-19,Groceries,515.93,Debit Card,Local market
+2024-12-20,Groceries,347.43,Debit Card,Local market
+2024-12-20,Food & Dining,539.27,Debit Card,Lunch with friends
+2024-12-20,Transportation,173.05,Net Banking,Petrol
+2024-12-20,Entertainment,793.04,Cash,Movie tickets
+2024-12-21,Shopping,2535.29,Credit Card,Clothes
+2024-12-21,Food & Dining,750.05,Credit Card,Street food
+2024-12-21,Education,1845.96,Credit Card,Online course
+2024-12-22,Education,2018.35,Cash,Coaching fees
+2024-12-22,Education,2259.78,Net Banking,Coaching fees
+2024-12-22,Utilities,1892.75,Credit Card,Mobile recharge
+2024-12-22,Education,937.94,Debit Card,Software subscription
+2024-12-22,Food & Dining,702.38,Debit Card,Street food
+2024-12-23,Shopping,1493.09,Cash,Electronics
+2024-12-23,Shopping,866.37,Credit Card,Amazon purchase
+2024-12-24,Transportation,355.24,Credit Card,Petrol
+2024-12-24,Education,3557.5,Credit Card,Online course
+2024-12-24,Transportation,210.01,Cash,Auto fare
+2024-12-25,Transportation,491.12,Debit Card,Bus ticket
+2024-12-26,Shopping,1992.83,Cash,Clothes
+2024-12-26,Food & Dining,227.22,Cash,Street food
+2024-12-26,Utilities,1875.97,Credit Card,Gas bill
+2024-12-26,Transportation,399.98,Cash,Metro card recharge
+2024-12-27,Healthcare,220.88,UPI,Doctor visit
+2024-12-27,Transportation,270.15,Net Banking,Auto fare
+2024-12-27,Food & Dining,531.45,Net Banking,Street food
+2024-12-27,Utilities,1887.45,UPI,Mobile recharge
