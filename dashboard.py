@@ -276,7 +276,7 @@ with tab1:
             plot_bgcolor="white", paper_bgcolor="white",
             height=420, margin=dict(l=10, r=60, t=40, b=10),
         )
-        st.plotly_chart(fig_bar, use_container_width=True)
+        st.plotly_chart(fig_bar, width="stretch")
 
     with c2:
         # Donut chart
@@ -291,14 +291,14 @@ with tab1:
             plot_bgcolor="white", paper_bgcolor="white",
             margin=dict(l=10, r=10, t=40, b=10),
         )
-        st.plotly_chart(fig_donut, use_container_width=True)
+        st.plotly_chart(fig_donut, width="stretch")
 
     st.markdown('<div class="section-header">📊 Category Summary Table</div>', unsafe_allow_html=True)
     display_cat = cat.copy()
     display_cat["total_amount"] = display_cat["total_amount"].apply(lambda x: f"₹{x:,.2f}")
     display_cat["avg_per_transaction"] = display_cat["avg_per_transaction"].apply(lambda x: f"₹{x:,.2f}")
     display_cat["percentage"] = display_cat["percentage"].apply(lambda x: f"{x:.1f}%")
-    st.dataframe(display_cat, use_container_width=True, height=300)
+    st.dataframe(display_cat, width="stretch", height=300)
 
 
 # ── TAB 2 : Monthly Trends ────────────────────────────────────────────────────
@@ -327,7 +327,7 @@ with tab2:
         height=420, margin=dict(l=10, r=10, t=40, b=10),
         yaxis=dict(tickformat="₹,.0f"),
     )
-    st.plotly_chart(fig_line, use_container_width=True)
+    st.plotly_chart(fig_line, width="stretch")
 
     # Stacked bar by category
     st.markdown('<div class="section-header">📊 Monthly Spend by Category (Stacked)</div>', unsafe_allow_html=True)
@@ -350,12 +350,12 @@ with tab2:
         height=420, margin=dict(l=10, r=10, t=40, b=10),
         legend=dict(orientation="h", yanchor="bottom", y=-0.4),
     )
-    st.plotly_chart(fig_stack, use_container_width=True)
+    st.plotly_chart(fig_stack, width="stretch")
 
     st.markdown('<div class="section-header">Monthly Summary Table</div>', unsafe_allow_html=True)
     disp_mon = mon[["month_name", "total", "transactions"]].copy()
     disp_mon["total"] = disp_mon["total"].apply(lambda x: f"₹{x:,.2f}")
-    st.dataframe(disp_mon, use_container_width=True, height=250)
+    st.dataframe(disp_mon, width="stretch", height=250)
 
 
 # ── TAB 3 : Payment Analysis ──────────────────────────────────────────────────
@@ -374,7 +374,7 @@ with tab3:
                               texttemplate="%{label}<br>%{percent}<br>₹%{value:,.0f}")
         fig_pie.update_layout(showlegend=False, height=420,
                               plot_bgcolor="white", paper_bgcolor="white")
-        st.plotly_chart(fig_pie, use_container_width=True)
+        st.plotly_chart(fig_pie, width="stretch")
 
     with p2:
         fig_pay_bar = px.bar(
@@ -390,7 +390,7 @@ with tab3:
             plot_bgcolor="white", paper_bgcolor="white",
             margin=dict(l=10, r=10, t=40, b=10),
         )
-        st.plotly_chart(fig_pay_bar, use_container_width=True)
+        st.plotly_chart(fig_pay_bar, width="stretch")
 
     # Payment × Category heatmap
     st.markdown('<div class="section-header">🔥 Payment × Category Heatmap</div>', unsafe_allow_html=True)
@@ -402,7 +402,7 @@ with tab3:
         title="Amount Spent: Payment Method × Category",
     )
     fig_heat.update_layout(height=350, plot_bgcolor="white", paper_bgcolor="white")
-    st.plotly_chart(fig_heat, use_container_width=True)
+    st.plotly_chart(fig_heat, width="stretch")
 
 
 # ── TAB 4 : Daily Patterns ────────────────────────────────────────────────────
@@ -427,7 +427,7 @@ with tab4:
         height=420, legend=dict(orientation="h", y=1.08),
         margin=dict(l=10, r=10, t=50, b=10),
     )
-    st.plotly_chart(fig_daily, use_container_width=True)
+    st.plotly_chart(fig_daily, width="stretch")
 
     st.markdown('<div class="section-header">📆 Spending by Day of Week</div>', unsafe_allow_html=True)
     fig_wkd = px.bar(
@@ -443,7 +443,7 @@ with tab4:
         plot_bgcolor="white", paper_bgcolor="white",
         margin=dict(l=10, r=10, t=40, b=10),
     )
-    st.plotly_chart(fig_wkd, use_container_width=True)
+    st.plotly_chart(fig_wkd, width="stretch")
 
 
 # ── TAB 5 : Transaction Log ───────────────────────────────────────────────────
@@ -461,13 +461,13 @@ with tab5:
     display_df2 = display_df[["date", "category", "amount", "payment_method", "note"]].copy()
     display_df2["date"] = display_df2["date"].dt.strftime("%d %b %Y")
     display_df2["amount"] = display_df2["amount"].apply(lambda x: f"₹{x:,.2f}")
-    st.dataframe(display_df2, use_container_width=True, height=500)
+    st.dataframe(display_df2, width="stretch", height=500)
 
     st.markdown('<div class="section-header">🔝 Top 10 Largest Expenses</div>', unsafe_allow_html=True)
     disp_top = top.copy()
     disp_top["date"]   = disp_top["date"].dt.strftime("%d %b %Y")
     disp_top["amount"] = disp_top["amount"].apply(lambda x: f"₹{x:,.2f}")
-    st.dataframe(disp_top, use_container_width=True, height=320)
+    st.dataframe(disp_top, width="stretch", height=320)
 
     # Download button
     csv_data = df[["date", "category", "amount", "payment_method", "note"]].copy()
@@ -521,3 +521,4 @@ st.markdown("""
     &nbsp;|&nbsp; A Python Course Project
 </div>
 """, unsafe_allow_html=True)
+
