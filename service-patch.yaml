@@ -1,0 +1,11 @@
+﻿spec:
+  ports:
+  - name: streamlit
+    port: 8501
+    protocol: TCP
+    targetPort: 8501
+    nodePort: 32426
+  - name: metrics
+    port: 8000
+    protocol: TCP
+    targetPort: 8000
