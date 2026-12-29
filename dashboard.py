@@ -334,14 +334,11 @@ met = key_metrics(df)
 
 st.markdown("""
 <div class="main-header">
-
     <h1>💰 Personal Expense Tracker</h1>
-
     <p>
         Interactive financial analytics dashboard —
         track, analyse & visualise your spending
     </p>
-
 </div>
 """, unsafe_allow_html=True)
 
@@ -413,24 +410,17 @@ if budget > 0 and len(selected_months) > 0:
         box-shadow:0 2px 8px rgba(0,0,0,.06);
         margin:16px 0;
     ">
-
         <b>{status} Monthly Budget Tracker</b>
-
         <p style="
             margin:6px 0;
             font-size:13px;
             color:#555;
         ">
-
             Avg monthly spend: ₹{avg_monthly:,.0f}
             / Budget: ₹{budget:,.0f}
-
             &nbsp;|&nbsp;
-
             Used: {budget_pct:.1f}%
-
         </p>
-
     </div>
     """, unsafe_allow_html=True)
 
@@ -1143,13 +1133,9 @@ st.markdown("""
     font-size:13px;
     padding:8px 0;
 ">
-
     💰 Personal Expense Tracker |
     Built with Python · Pandas · Plotly · Streamlit
-
     &nbsp;|&nbsp;
-
     A Python Course Project
-
 </div>
 """, unsafe_allow_html=True)
